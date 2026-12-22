@@ -1,0 +1,22 @@
+# Never commit OEM firmware binaries, calibration containers, or security artifacts
+*.bin
+*.BIN
+*.gbf
+*.GBF
+*.utl
+*.UTL
+*.ssa
+*.SSA
+*.rom
+*.ROM
+*.dwn
+*.DWN
+*.hex
+*.s19
+*.srec
+*.elf
+*.gzf
+*.gpr
+*.rep/
+.DS_Store
+Thumbs.db
